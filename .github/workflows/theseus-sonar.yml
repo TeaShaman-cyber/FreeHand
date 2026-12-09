@@ -1,0 +1,41 @@
+name: Theseus Sonar initial baseline
+on:
+  push:
+    branches: [qa/sonar-38]
+    paths:
+      - .github/workflows/theseus-sonar.yml
+permissions:
+  contents: read
+jobs:
+  scan:
+    if: github.repository == 'TeaShaman-cyber/FreeHand'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ee2e106f0b998cc4c8ed27fa0615e4aa757686af
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify initial main source identity
+        run: test "$(git rev-parse HEAD)" = ee2e106f0b998cc4c8ed27fa0615e4aa757686af
+      - uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad
+        id: auth
+        with:
+          project-key: TeaShaman-cyber_FreeHand
+          export-env: false
+      - uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
+        env:
+          SONAR_TOKEN: ${{ steps.auth.outputs.sonar-token }}
+        with:
+          args: >-
+            -Dsonar.organization=teashaman-cyber
+            -Dsonar.projectKey=TeaShaman-cyber_FreeHand
+            -Dsonar.branch.name=main
+            -Dsonar.scm.revision=ee2e106f0b998cc4c8ed27fa0615e4aa757686af
+            -Dsonar.sources=src/freehand,desktop
+            -Dsonar.tests=tests
+            -Dsonar.qualitygate.wait=false
