@@ -1,0 +1,74 @@
+[
+  {
+    "key": "Unpin",
+    "first_line": 104,
+    "last_line": 221,
+    "first": "取消置顶",
+    "effective": "取消置顶",
+    "changed": false
+  },
+  {
+    "key": "Wrap",
+    "first_line": 104,
+    "last_line": 213,
+    "first": "折行",
+    "effective": "换行",
+    "changed": true
+  },
+  {
+    "key": "New session",
+    "first_line": 56,
+    "last_line": 211,
+    "first": "新建会话",
+    "effective": "新建会话",
+    "changed": false
+  },
+  {
+    "key": "Delete…",
+    "first_line": 67,
+    "last_line": 226,
+    "first": "删除…",
+    "effective": "删除…",
+    "changed": false
+  },
+  {
+    "key": "Install & edit skills",
+    "first_line": 91,
+    "last_line": 208,
+    "first": "安装与编辑技能",
+    "effective": "安装与编辑技能",
+    "changed": false
+  },
+  {
+    "key": "Pin",
+    "first_line": 103,
+    "last_line": 220,
+    "first": "置顶",
+    "effective": "置顶",
+    "changed": false
+  },
+  {
+    "key": "Archive",
+    "first_line": 104,
+    "last_line": 222,
+    "first": "归档",
+    "effective": "归档",
+    "changed": false
+  },
+  {
+    "key": "Rename",
+    "first_line": 104,
+    "last_line": 223,
+    "first": "重命名",
+    "effective": "重命名",
+    "changed": false
+  },
+  {
+    "key": "Split",
+    "first_line": 104,
+    "last_line": 212,
+    "first": "分栏",
+    "effective": "并排",
+    "changed": true
+  }
+]

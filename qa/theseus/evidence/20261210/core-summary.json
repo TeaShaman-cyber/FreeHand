@@ -1,0 +1,70 @@
+[
+  {
+    "file": "core-1.xml",
+    "counts": {
+      "tests": 746,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    "nonpassing": [
+      {
+        "test": "tests.test_copilot_sdk_contract::test_native_sdk_preserves_prompt_tools_history_and_one_call_per_turn",
+        "kind": "skipped",
+        "message": "Set FREEHAND_TEST_COPILOT_RUNTIME to a pre-downloaded Copilot runtime bundle"
+      },
+      {
+        "test": "tests.test_runtime::test_harbor_adapter_points_at_the_packaged_runtime",
+        "kind": "skipped",
+        "message": "could not import 'harbor': No module named 'harbor'"
+      },
+      {
+        "test": "tests.test_snapshot_repositories::test_repository_marker_uses_the_filesystems_case_rules",
+        "kind": "skipped",
+        "message": "case-sensitive filesystem: .GIT is not a Git repository marker"
+      }
+    ]
+  },
+  {
+    "file": "core-2.xml",
+    "counts": {
+      "tests": 715,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 2
+    },
+    "nonpassing": [
+      {
+        "test": "tests.test_desktop_updates::test_desktop_update_chain[desktop_updates.js]",
+        "kind": "skipped",
+        "message": "Run npm ci in desktop to exercise the update chain"
+      },
+      {
+        "test": "tests.test_desktop_updates::test_desktop_update_chain[desktop_release_updates.js]",
+        "kind": "skipped",
+        "message": "Run npm ci in desktop to exercise the update chain"
+      },
+      {
+        "test": "tests.test_limits::test_install_runs_the_fixed_npm_command_only_when_confirmed",
+        "kind": "failure",
+        "message": "KeyError: 'can_install'"
+      }
+    ]
+  },
+  {
+    "file": "core-3.xml",
+    "counts": {
+      "tests": 728,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    "nonpassing": [
+      {
+        "test": "tests.test_copilot_sdk_contract::test_pinned_sdk_still_has_the_device_code_api_the_adapter_uses",
+        "kind": "skipped",
+        "message": "The optional Copilot SDK is not installed"
+      }
+    ]
+  }
+]
